@@ -40,15 +40,3 @@ python src/etape_g_carte.py --image mon_document.jpg
 ![Tampon ajouté, détecté](resultats/figures/test_doc_007_falsifie.png)
 ![Mot remplacé, manqué](resultats/figures/test_doc_022_falsifie.png)
 
-## Limites
-- Seulement trois gabarits à l'entraînement.
-- Sur 11 paires retouchées à la main (`test_manual`), les quatre modèles sont proches du hasard.
-- Le CNN détecte surtout les ajouts visibles ; il manque la plupart des chiffres modifiés.
-- Les scores varient d'un entraînement à l'autre (AUC du CNN par document : 0,91 puis 0,81).
-
-## Notes sur les données
-Les originaux synthétiques proviennent du générateur d'un membre du groupe :
-https://github.com/amour05/document-forgery-detection
-
-`build_dataset.py` attend les données de ce dépôt et un dossier local de paires manuelles, non inclus ici.
-La version publiée a ensuite été renommée et une paire d'entraînement retirée (`retirer_paire.py`).

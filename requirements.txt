@@ -1,0 +1,11 @@
+numpy
+pandas
+opencv-python-headless
+scikit-image
+scikit-learn
+joblib
+pillow
+datasets
+huggingface_hub
+tensorflow
+pytesseract   # seulement pour dataset_tools/build_dataset.py (+ le logiciel tesseract-ocr)

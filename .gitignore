@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+iia/
+dataset/
+patchs/
+modeles/
+modeles_dl/
+cartes/
+*.zip
+*.keras
+*.joblib
+.env
